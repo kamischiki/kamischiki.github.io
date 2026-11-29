@@ -3,8 +3,49 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Hanna Kamyshanska</title>
-  <meta name="description" content="Artist & data scientist. Oil paintings, charcoal drawings, sketch notes, and the apps Proyav and Arkusch.">
+  <title>Hanna Kamyshanska | Artist, Data Scientist &amp; Sketch Notes</title>
+  <meta name="description" content="Frankfurt-based artist and data scientist Hanna Kamyshanska: oil paintings, charcoal drawings, illustrated sketch notes, and the Proyav and Arkusch apps.">
+  <link rel="canonical" href="https://kamischiki.de/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1c1c1a">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kamischiki.de/">
+  <meta property="og:title" content="Hanna Kamyshanska | Artist, Data Scientist &amp; Sketch Notes">
+  <meta property="og:description" content="Oil paintings, charcoal drawings, illustrated explanations, and apps by Frankfurt-based artist and data scientist Hanna Kamyshanska.">
+  <meta property="og:image" content="https://kamischiki.de/images/paintings/pond.jpeg">
+  <meta property="og:image:alt" content="Reflection of Stillness, an oil painting by Hanna Kamyshanska">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hanna Kamyshanska | Artist, Data Scientist &amp; Sketch Notes">
+  <meta name="twitter:description" content="Oil paintings, charcoal drawings, illustrated explanations, and apps by Hanna Kamyshanska.">
+  <meta name="twitter:image" content="https://kamischiki.de/images/paintings/pond.jpeg">
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Hanna Kamyshanska",
+    "url": "https://kamischiki.de/",
+    "image": "https://kamischiki.de/images/profile/bio_foto_tall.jpg",
+    "jobTitle": ["Artist", "Data Scientist"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Frankfurt",
+      "addressCountry": "DE"
+    },
+    "sameAs": [
+      "https://www.instagram.com/hannakamyshanska/",
+      "https://medium.com/@MarginsExplained",
+      "https://www.youtube.com/@MarginsExplained"
+    ],
+    "knowsAbout": [
+      "Oil painting",
+      "Charcoal drawing",
+      "Data science",
+      "Computational neuroscience",
+      "Sketchnoting"
+    ]
+  }
+  </script>
 
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -28,7 +69,10 @@
     <li class="nav-dropdown" id="nav-apps">
       <button type="button" class="nav-dropdown-toggle" aria-haspopup="true"
         aria-expanded="false" aria-controls="nav-apps-menu">Apps</button>
-      <ul class="nav-submenu" id="nav-apps-menu" role="list"></ul>
+      <ul class="nav-submenu" id="nav-apps-menu" role="list">
+        <li><a href="#proyav"><span>Proyav</span></a></li>
+        <li><a href="#arkusch"><span>Arkusch</span></a></li>
+      </ul>
     </li>
     <li><a href="#notes">Sketch Notes</a></li>
     <li><a href="#about">About</a></li>
@@ -40,7 +84,8 @@
 
 <!-- ── HERO — full bleed painting, nothing else ─────────── -->
 <section id="home" aria-label="Introduction">
-  <img id="hero-img" src="" alt="" fetchpriority="high">
+  <h1 class="visually-hidden">Hanna Kamyshanska — Artist, Data Scientist and Sketch Note Creator</h1>
+  <img id="hero-img" src="images/paintings/frogs.jpg" alt="The Imposter, an oil painting by Hanna Kamyshanska" fetchpriority="high">
   <span id="hero-caption" class="hero-caption"></span>
   <a href="#art" class="hero-scroll-hint" aria-label="Scroll to work">
     <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -62,6 +107,8 @@
       <p class="gallery-desc">
         Oil, charcoal, acrylic — landscapes, portraits, still life.
         From impressionistic to realistic, each piece is a study in seeing.
+        Explore paintings including <em>The Imposter</em>, <em>Heart of the Swamp</em>,
+        <em>Apple Blossom</em>, and <em>Reflection of Stillness</em>, alongside charcoal portraits.
       </p>
       <ul class="gallery-filters" role="list" aria-label="Filter artworks" style="margin-top:1rem">
         <li><button data-filter="all" class="active">All</button></li>
@@ -70,11 +117,157 @@
       </ul>
     </div>
   </div>
-  <div id="gallery-grid" role="list" aria-label="Artwork gallery"></div>
+  <div id="gallery-grid" role="list" aria-label="Artwork gallery">
+    <div class="gallery-item" data-category="painting" data-index="0" role="button" tabindex="0" aria-label="View The Imposter">
+      <img src="images/paintings/frogs.jpg" alt="The Imposter, oil on canvas by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">The Imposter</div><div class="gallery-item-meta">Oil on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="1" role="button" tabindex="0" aria-label="View Phlox (Homage to Kramskoi)">
+      <img src="images/paintings/phlox.jpg" alt="Phlox (Homage to Kramskoi), oil painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Phlox (Homage to Kramskoi)</div><div class="gallery-item-meta">Oil on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="2" role="button" tabindex="0" aria-label="View Reflection of Stillness">
+      <img src="images/paintings/pond.jpeg" alt="Reflection of Stillness, oil painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Reflection of Stillness</div><div class="gallery-item-meta">Oil on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="3" role="button" tabindex="0" aria-label="View Apple Blossom">
+      <img src="images/paintings/apple_blossom.jpg" alt="Apple Blossom, oil painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Apple Blossom</div><div class="gallery-item-meta">Oil on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="4" role="button" tabindex="0" aria-label="View Bumblebee">
+      <img src="images/paintings/bumblebee.jpg" alt="Bumblebee, oil painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Bumblebee</div><div class="gallery-item-meta">Oil on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="5" role="button" tabindex="0" aria-label="View Cyclamen">
+      <img src="images/paintings/cyclamen.jpeg" alt="Cyclamen, oil painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Cyclamen</div><div class="gallery-item-meta">Oil on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="6" role="button" tabindex="0" aria-label="View Heart of the Swamp">
+      <img src="images/paintings/Wetlands1.jpeg" alt="Heart of the Swamp, oil painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Heart of the Swamp</div><div class="gallery-item-meta">Oil on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="7" role="button" tabindex="0" aria-label="View The Flooded Grove">
+      <img src="images/paintings/Wetlands2.jpg" alt="The Flooded Grove, oil painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">The Flooded Grove</div><div class="gallery-item-meta">Oil on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="8" role="button" tabindex="0" aria-label="View Winter forest">
+      <img src="images/paintings/winter.jpeg" alt="Winter forest, oil painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Winter forest</div><div class="gallery-item-meta">Oil on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="9" role="button" tabindex="0" aria-label="View Deep Forest">
+      <img src="images/paintings/deep_forest.jpeg" alt="Deep Forest, acrylic painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Deep Forest</div><div class="gallery-item-meta">Acrylic on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="10" role="button" tabindex="0" aria-label="View Silent Waters, Drifting Skies">
+      <img src="images/paintings/silent_waters.jpeg" alt="Silent Waters, Drifting Skies, oil painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Silent Waters, Drifting Skies</div><div class="gallery-item-meta">Oil on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="11" role="button" tabindex="0" aria-label="View From Above">
+      <img src="images/paintings/above.jpeg" alt="From Above, oil painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">From Above</div><div class="gallery-item-meta">Oil on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="12" role="button" tabindex="0" aria-label="View From Below">
+      <img src="images/paintings/below.jpeg" alt="From Below, oil painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">From Below</div><div class="gallery-item-meta">Oil on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="13" role="button" tabindex="0" aria-label="View Storm">
+      <img src="images/paintings/storm.png" alt="Storm, acrylic painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Storm</div><div class="gallery-item-meta">Acrylic on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="14" role="button" tabindex="0" aria-label="View Still">
+      <img src="images/paintings/still.jpeg" alt="Still, acrylic painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Still</div><div class="gallery-item-meta">Acrylic on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="15" role="button" tabindex="0" aria-label="View Nasturtium">
+      <img src="images/paintings/nasturtium.jpeg" alt="Nasturtium, oil painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Nasturtium</div><div class="gallery-item-meta">Oil on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="16" role="button" tabindex="0" aria-label="View Resilience">
+      <img src="images/paintings/resilience.jpeg" alt="Resilience, oil painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Resilience</div><div class="gallery-item-meta">Oil on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="17" role="button" tabindex="0" aria-label="View The Perspective">
+      <img src="images/paintings/perspective.jpeg" alt="The Perspective, oil painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">The Perspective</div><div class="gallery-item-meta">Oil on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="painting" data-index="18" role="button" tabindex="0" aria-label="View Crashout">
+      <img src="images/paintings/crashout.jpeg" alt="Crashout, oil painting by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Crashout</div><div class="gallery-item-meta">Oil on canvas</div></div>
+    </div>
+    <div class="gallery-item" data-category="drawing" data-index="19" role="button" tabindex="0" aria-label="View Ola">
+      <img src="images/drawings/ola.png" alt="Ola, graphite drawing by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Ola</div><div class="gallery-item-meta">Graphite on paper</div></div>
+    </div>
+    <div class="gallery-item" data-category="drawing" data-index="20" role="button" tabindex="0" aria-label="View Besy">
+      <img src="images/drawings/besy.jpeg" alt="Besy, charcoal drawing by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Besy</div><div class="gallery-item-meta">Charcoal on paper</div></div>
+    </div>
+    <div class="gallery-item" data-category="drawing" data-index="21" role="button" tabindex="0" aria-label="View Liliya">
+      <img src="images/drawings/liliya.jpeg" alt="Liliya, charcoal drawing by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Liliya</div><div class="gallery-item-meta">Charcoal on paper</div></div>
+    </div>
+    <div class="gallery-item" data-category="drawing" data-index="22" role="button" tabindex="0" aria-label="View Drawing 1">
+      <img src="images/drawings/akt_study_1.jpg" alt="Charcoal drawing study by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Drawing 1</div><div class="gallery-item-meta">Charcoal on paper</div></div>
+    </div>
+    <div class="gallery-item" data-category="drawing" data-index="23" role="button" tabindex="0" aria-label="View Portrait Study">
+      <img src="images/drawings/portrait_study.png" alt="Portrait Study, charcoal drawing by Hanna Kamyshanska" loading="lazy">
+      <div class="gallery-item-info"><div class="gallery-item-title">Portrait Study</div><div class="gallery-item-meta">Charcoal on paper</div></div>
+    </div>
+  </div>
 </section>
 
-<!-- ── APPS — one section per app, built from SITE_CONFIG.apps ── -->
-<div id="apps"></div>
+<!-- ── APPS ──────────────────────────────────────────────── -->
+<div id="apps">
+  <section id="proyav" class="app-section" aria-labelledby="proyav-title">
+    <div class="app-inner">
+      <div class="app-title-block"><div class="app-title-text">
+        <h2 class="section-title" id="proyav-title">Proyav</h2>
+        <p class="app-subtitle">proh-yav · Прояв · revelation, manifestation, display, development</p>
+      </div></div>
+      <div class="app-details">
+        <p class="app-desc">A drawing aid built by an artist, for artists. Proyav gives you a second eye while you draw: flip and rotate references, compare proportions with guides, and check values in grayscale or blur. Built for artists who want to see their work with fresh eyes. Available for iPhone and iPad.</p>
+        <div class="app-features-col">
+          <ul class="app-features">
+            <li><span class="feature-heading">SEE</span><span class="feature-text">Flip horizontally or vertically, and rotate your reference.</span></li>
+            <li><span class="feature-heading">MEASURE</span><span class="feature-text">Overlay drawing guides including the golden ratio spiral and Loomis head.</span></li>
+            <li><span class="feature-heading">FEEL</span><span class="feature-text">Blur, adjust contrast, or switch to grayscale to reveal structure.</span></li>
+            <li><span class="feature-heading">TRAIN</span><span class="feature-text">Build a daily drawing habit with prompts across 14 topics.</span></li>
+            <li><span class="feature-heading">PRIVATE</span><span class="feature-text">Works offline, with no account or subscription.</span></li>
+          </ul>
+          <div class="app-actions"><a href="https://apps.apple.com/de/app/proyav-artist-drawing-aid/id6761647351" target="_blank" rel="noopener" class="btn-appstore">Download Proyav for iPhone and iPad</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="arkusch" class="app-section" aria-labelledby="arkusch-title">
+    <div class="app-inner">
+      <div class="app-title-block">
+        <img class="app-logo" src="images/arkusch/logo.webp" alt="">
+        <div class="app-title-text">
+          <h2 class="section-title" id="arkusch-title">Arkusch</h2>
+          <p class="app-subtitle">ar-koosh · Аркуш · sheet of paper, leaf, page</p>
+        </div>
+      </div>
+      <div class="app-details">
+        <p class="app-desc">A flexible plant catalogue for the details serious collectors care about: lineage, locations, history, purchase records, video notes, and more. Arkusch keeps your collection searchable and organized across iPhone, iPad, and Mac.</p>
+        <div class="app-features-col">
+          <ul class="app-features">
+            <li><span class="feature-heading">CATALOGUE</span><span class="feature-text">Give every plant a searchable record with photos, cultivar, video notes, and custom fields for lineage, soil pH, costs, or anything else.</span></li>
+            <li><span class="feature-heading">LOCATIONS</span><span class="feature-text">Group plants by room, bed, or area. PRO adds GPS pins and nearby-plant notes for outdoor collections.</span></li>
+            <li><span class="feature-heading">PLANT HISTORY</span><span class="feature-text">Log repotting, treatments, growth, purchases, and sales; set custom reminders with your own instructions.</span></li>
+            <li><span class="feature-heading">CSV &amp; BACKUPS</span><span class="feature-text">Import your existing spreadsheet and export your collection and media whenever you need a backup or want to move.</span></li>
+            <li><span class="feature-heading">SYNC &amp; PRIVACY</span><span class="feature-text">Optionally sync across iPhone, iPad, and Mac with iCloud. Your collection is stored on your device; no account is needed.</span></li>
+          </ul>
+          <div class="app-actions">
+            <a href="https://apps.apple.com/de/app/arkusch/id6786742492" target="_blank" rel="noopener" class="btn-appstore">Download Arkusch for iPhone, iPad, and Mac</a>
+            <a class="app-link" href="https://arkusch.kamischiki.de/" target="_blank" rel="noopener">Explore the Arkusch website</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
 
 <!-- ── SKETCH NOTES ──────────────────────────────────────── -->
 <section id="notes" aria-labelledby="notes-title">
@@ -98,17 +291,73 @@
       </ul>
     </div>
   </div>
-  <div id="notes-grid"></div>
+  <div id="notes-grid">
+    <article class="note-card">
+      <div class="note-thumb-wrap"><img class="note-thumb" src="images/sketchnotes/tech_debt.png" alt="Technical Debt sketchnote" loading="lazy"><span class="note-topic">Tech</span></div>
+      <div class="note-body"><h3 class="note-title">Technical Debt</h3><p class="note-desc">They are in the walls...</p></div>
+      <div class="note-links"><a class="note-link" href="https://medium.com/code-like-a-girl/technical-debt-9c4092051bec" target="_blank" rel="noopener">Read</a><a class="note-link" href="https://youtu.be/nP2n61zexs4" target="_blank" rel="noopener">Watch</a></div>
+    </article>
+    <article class="note-card">
+      <div class="note-thumb-wrap"><img class="note-thumb" src="images/sketchnotes/agile-babelfish.jpeg" alt="Agile Babel Fish sketchnote" loading="lazy"><span class="note-topic">Methods</span></div>
+      <div class="note-body"><h3 class="note-title">Agile Babel Fish</h3><p class="note-desc">The fears behind agile methodologies.</p></div>
+      <div class="note-links"><a class="note-link" href="https://medium.com/code-like-a-girl/what-nobody-tells-phds-about-agile-68c17c2c74d3" target="_blank" rel="noopener">Read</a><a class="note-link" href="https://youtu.be/RCCrWs2AJAM" target="_blank" rel="noopener">Watch</a></div>
+    </article>
+    <article class="note-card">
+      <div class="note-thumb-wrap"><img class="note-thumb" src="images/sketchnotes/DoD.png" alt="Definition of Done sketchnote" loading="lazy"><span class="note-topic">Tech</span></div>
+      <div class="note-body"><h3 class="note-title">Definition of Done</h3><p class="note-desc">A million-dollar problem: how do we define good enough?</p></div>
+      <div class="note-links"><a class="note-link" href="https://medium.com/design-bootcamp/defining-good-enough-is-a-million-dollar-problem-2a2bc24c25b5" target="_blank" rel="noopener">Read</a><a class="note-link" href="https://youtu.be/ixuZ-Vet3Rw" target="_blank" rel="noopener">Watch</a></div>
+    </article>
+    <article class="note-card">
+      <div class="note-thumb-wrap"><img class="note-thumb" src="images/sketchnotes/disruptive_tech.jpeg" alt="Disruptive innovation sketchnote" loading="lazy"><span class="note-topic">Business</span></div>
+      <div class="note-body"><h3 class="note-title">Disruptive Innovation</h3><p class="note-desc">Why established companies keep missing the next big thing.</p></div>
+      <div class="note-links"><a class="note-link" href="https://medium.com/design-bootcamp/the-thing-that-isnt-a-threat-c07fbadac8eb" target="_blank" rel="noopener">Read</a><a class="note-link" href="https://youtu.be/DFUmg-OsmCU" target="_blank" rel="noopener">Watch</a></div>
+    </article>
+    <article class="note-card">
+      <div class="note-thumb-wrap"><img class="note-thumb" src="images/sketchnotes/scrum.jpeg" alt="Why Scrum Works sketchnote" loading="lazy"><span class="note-topic">Methods</span></div>
+      <div class="note-body"><h3 class="note-title">Why Scrum Works</h3><p class="note-desc">The athlete's approach to agile project management.</p></div>
+      <div class="note-links"><a class="note-link" href="https://medium.com/@MarginsExplained/why-scrum-works-842e5f9d4aba" target="_blank" rel="noopener">Read</a><a class="note-link" href="https://youtu.be/yfQ46hTQ_u0" target="_blank" rel="noopener">Watch</a></div>
+    </article>
+    <article class="note-card">
+      <div class="note-thumb-wrap"><img class="note-thumb" src="images/sketchnotes/ml.jpeg" alt="How Machine Learning Works sketchnote" loading="lazy"><span class="note-topic">Tech</span></div>
+      <div class="note-body"><h3 class="note-title">How Machine Learning Works</h3><p class="note-desc">A visual explanation of how we teach machines to think.</p></div>
+      <div class="note-links"><a class="note-link" href="https://medium.com/@MarginsExplained/how-we-teach-machines-to-think-748d39981226" target="_blank" rel="noopener">Read</a><a class="note-link" href="https://youtu.be/7Ga-PpEnVeg" target="_blank" rel="noopener">Watch</a></div>
+    </article>
+    <article class="note-card">
+      <div class="note-thumb-wrap"><img class="note-thumb" src="images/sketchnotes/zombie_tasks.png" alt="Why Your To-Do List Has Zombies sketchnote" loading="lazy"><span class="note-topic">Thinking</span></div>
+      <div class="note-body"><h3 class="note-title">Why Your To-Do List Has Zombies (and How to Kill Them)</h3><div class="note-desc">A visual guide to unfinished tasks that keep coming back.</div></div>
+      <div class="note-links"><a class="note-link" href="https://medium.com/no-time/why-your-todo-tasks-wont-die-and-how-to-kill-them-cd818ce0aa10" target="_blank" rel="noopener">Read</a><a class="note-link" href="https://youtu.be/W5Gk_X1OWbE" target="_blank" rel="noopener">Watch</a></div>
+    </article>
+    <article class="note-card">
+      <div class="note-thumb-wrap"><img class="note-thumb" src="images/sketchnotes/5why.jpeg" alt="Five Whys sketchnote" loading="lazy"><span class="note-topic">Thinking</span></div>
+      <div class="note-body"><h3 class="note-title">5 Whys</h3><p class="note-desc">A simple tool for getting to the root of a problem.</p></div>
+      <div class="note-links"><a class="note-link" href="https://youtu.be/18zzv5mtoB0" target="_blank" rel="noopener">Watch</a></div>
+    </article>
+    <article class="note-card">
+      <div class="note-thumb-wrap"><img class="note-thumb" src="images/sketchnotes/design_sprint.jpeg" alt="Design Sprint sketchnote" loading="lazy"><span class="note-topic">Methods</span></div>
+      <div class="note-body"><h3 class="note-title">Design Sprint</h3><p class="note-desc">How to get from problem to tested prototype in five days.</p></div>
+      <div class="note-links"><a class="note-link" href="https://medium.com/design-bootcamp/major-tom-to-ground-control-stop-wasting-months-on-bad-ideas-a6f587907266" target="_blank" rel="noopener">Read</a><a class="note-link" href="https://youtu.be/6p7WWpJLc3M" target="_blank" rel="noopener">Watch</a></div>
+    </article>
+    <article class="note-card">
+      <div class="note-thumb-wrap"><img class="note-thumb" src="images/sketchnotes/JTBD.jpeg" alt="Jobs to Be Done sketchnote" loading="lazy"><span class="note-topic">Business</span></div>
+      <div class="note-body"><h3 class="note-title">Jobs to Be Done</h3><p class="note-desc">Why people really buy things.</p></div>
+      <div class="note-links"><a class="note-link" href="https://youtu.be/tuCOjql6cqM" target="_blank" rel="noopener">Watch</a></div>
+    </article>
+  </div>
 </section>
 
 <!-- ── ABOUT ─────────────────────────────────────────────── -->
 <section id="about" aria-labelledby="about-title">
   <div class="about-inner">
-    <div id="about-photo-wrap" class="about-photo-wrap fade-in"></div>
+    <div id="about-photo-wrap" class="about-photo-wrap fade-in"><img src="images/profile/bio_foto_tall.jpg" alt="Hanna Kamyshanska" class="about-photo"><div class="about-accent"></div></div>
     <div class="fade-in">
       <h2 class="section-title" id="about-title">Hanna<br>Kamyshanska</h2>
       <p class="section-label">About</p>
-      <div id="about-body"></div>
+      <div id="about-body">
+        <p>I paint in oil and charcoal — landscapes, portraits, and still life — and work as a data scientist. Both are about looking past what you expect to see and finding what's actually there.</p>
+        <p>I built Proyav when I couldn't find the drawing tool I wanted: one that helps you see your own work with fresh eyes. I built Arkusch because my plant collection kept growing and I needed a way to keep track of it.</p>
+        <p>During my PhD in computational neuroscience and years in industry, I kept noticing that the best explanations are often hidden in analogies and unexpected connections. My sketch notes translate ideas from technology, business, and design into something you can understand at a glance.</p>
+        <p>Based in Frankfurt, Germany.</p>
+      </div>
       <div id="about-tags" class="about-tags" style="margin-top:2rem"></div>
     </div>
   </div>
@@ -124,14 +373,27 @@
         Interested in a painting, have a question about Proyav or Arkusch,
         or want to collaborate on something unexpected?
       </p>
-      <div id="contact-links" class="fade-in"></div>
+      <div id="contact-links" class="fade-in">
+        <a href="https://medium.com/@MarginsExplained" target="_blank" rel="noopener" class="contact-link"><div><div class="contact-link-label">Medium</div><div class="contact-link-value">@MarginsExplained</div></div></a>
+        <a href="https://www.youtube.com/@MarginsExplained" target="_blank" rel="noopener" class="contact-link"><div><div class="contact-link-label">YouTube</div><div class="contact-link-value">In the Margins | Ideas Explained</div></div></a>
+        <a href="https://www.instagram.com/hannakamyshanska/" target="_blank" rel="noopener" class="contact-link"><div><div class="contact-link-label">Instagram</div><div class="contact-link-value">@hannakamyshanska</div></div></a>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ── FOOTER ────────────────────────────────────────────── -->
 <footer>
-  <p id="footer-links"></p>
+  <p id="footer-links">
+    © 2026 Hanna Kamyshanska &nbsp;·&nbsp;
+    <a href="https://medium.com/@MarginsExplained" target="_blank" rel="noopener">Medium</a> &nbsp;·&nbsp;
+    <a href="https://www.youtube.com/@MarginsExplained" target="_blank" rel="noopener">YouTube</a> &nbsp;·&nbsp;
+    <a href="https://www.instagram.com/hannakamyshanska/" target="_blank" rel="noopener">Instagram</a> &nbsp;·&nbsp;
+    <a href="https://apps.apple.com/de/app/proyav-artist-drawing-aid/id6761647351" target="_blank" rel="noopener">Proyav</a> &nbsp;·&nbsp;
+    <a href="https://apps.apple.com/de/app/arkusch/id6786742492" target="_blank" rel="noopener">Arkusch</a> &nbsp;·&nbsp;
+    <a href="impressum.html">Impressum</a> &nbsp;·&nbsp;
+    <a href="privacy.html">Datenschutzerklärung</a>
+  </p>
 </footer>
 
 <!-- ── LIGHTBOX ──────────────────────────────────────────── -->

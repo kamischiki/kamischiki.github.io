@@ -29,9 +29,9 @@ Based in Frankfurt.
   },
 
   heroImages: [
-    { src: "images/paintings/frogs.jpg",  caption: "Oil on canvas" },
-    { src: "images/drawings/besy.jpeg",  caption: "Charcoal on paper" },
-    { src: "images/paintings/pond.jpeg",  caption: "Oil on canvas" },
+    { src: "images/paintings/frogs.jpg",  caption: "The Imposter — oil on canvas" },
+    { src: "images/drawings/besy.jpeg",  caption: "Besy — charcoal on paper" },
+    { src: "images/paintings/pond.jpeg",  caption: "Reflection of Stillness — oil on canvas" },
   ],
 
   paintings: [
@@ -204,26 +204,30 @@ PROYAV gives you that second eye. Mid-session, on your own, whenever you need it
     {
       id: "arkusch",
       name: "Arkusch",
-      logo: "images/arkusch/logo.png",
+      logo: "images/arkusch/logo.webp",
       subtitle: "ar-koosh · Аркуш · sheet of paper, leaf, page",
       tagline: "Index for plant collectors",
       appstore: "https://apps.apple.com/de/app/arkusch/id6786742492",
       buttonLabel: "Download for iPhone, iPad &amp; Mac",
-      desc: `Plant care is self care.
+      desc: `A flexible plant catalogue for the details serious collectors care about: lineage, locations, history, purchase records, video notes, and more.
 
-I made Arkusch to bring order to my own plant collection: one place for everything important.`,
+Arkusch keeps your collection searchable and organized across iPhone, iPad, and Mac.`,
       features: [
-        { heading: "TRACK",   text: "Not just name and photo: tags, links, location, events, purchase price, and anything else that matters in your own custom fields." },
-        { heading: "REMIND",  text: "Plant-specific reminders. When you complete one, it can be converted into an event on that plant." },
-        { heading: "PROTECT", text: "Import from CSV, sync with iCloud, export backups. Your collection stays yours." },
-        { heading: "SPEAK",   text: "English, Deutsch, Українська." }
+        { heading: "CATALOGUE", text: "Give every plant a searchable record with photos, cultivar, video notes, and custom fields for lineage, soil pH, costs, or anything else." },
+        { heading: "LOCATIONS", text: "Group plants by room, bed, or area. PRO adds GPS pins and nearby-plant notes for outdoor collections." },
+        { heading: "PLANT HISTORY", text: "Log repotting, treatments, growth, purchases, and sales; set custom reminders with your own instructions." },
+        { heading: "CSV & BACKUPS", text: "Import your existing spreadsheet and export your collection and media whenever you need a backup or want to move." },
+        { heading: "SYNC & PRIVACY", text: "Optionally sync across iPhone, iPad, and Mac with iCloud. Your collection is stored on your device; no account is needed." },
+      ],
+      links: [
+        { href: "https://arkusch.kamischiki.de/", label: "Explore the Arkusch website" },
       ],
       screens: [
-        "images/arkusch/Slice%201.png",
-        "images/arkusch/Slice%202.png",
-        "images/arkusch/Slice%204.png",
-        "images/arkusch/Slice%205.png",
-        "images/arkusch/Slice%206.png",
+        "images/arkusch/Slice%201.webp",
+        "images/arkusch/Slice%202.webp",
+        "images/arkusch/Slice%204.webp",
+        "images/arkusch/Slice%205.webp",
+        "images/arkusch/Slice%206.webp",
       ],
     },
   ],

@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 /* ── Identity ─────────────────────────────────────────────── */
 function setIdentity(C) {
-  document.title = C.name;
+  document.title = `${C.name} | Artist, Data Scientist & Sketch Notes`;
   document.querySelectorAll("[data-name]").forEach(el => el.textContent = C.name);
   // nav logo is now an <img> — no text injection needed
 }
@@ -139,6 +139,8 @@ let masonryResizeListener = null;
 function balanceMasonryColumns(grid) {
   const items = Array.from(grid.querySelectorAll(".gallery-item"));
   if (!items.length) return;
+
+  grid.classList.add("is-masonry");
 
   const GAP = 24; // px — keep in sync with --gap
 
